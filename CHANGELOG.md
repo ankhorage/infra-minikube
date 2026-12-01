@@ -1,5 +1,11 @@
 # @ankhorage/minikube
 
+## 0.4.138
+
+### Patch Changes
+
+- 23f5b8e: update packages
+
 ## 0.4.137
 
 ### Patch Changes
